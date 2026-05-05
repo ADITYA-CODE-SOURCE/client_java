@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.6.2](https://github.com/prometheus/client_java/compare/v1.6.1...v1.6.2) (2026-05-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.github.ben-manes.caffeine:caffeine to v3.2.4 ([#2088](https://github.com/prometheus/client_java/issues/2088)) ([144eb61](https://github.com/prometheus/client_java/commit/144eb61030d412afe83631b8f341d2cb1595ab1c))
+
+
+### Documentation
+
+* Document OM2  ([#2059](https://github.com/prometheus/client_java/issues/2059)) ([45d753c](https://github.com/prometheus/client_java/commit/45d753c418f005fbb17bf7caca3dc94655717687))
+
 ## [1.6.1](https://github.com/prometheus/client_java/compare/v1.6.0...v1.6.1) (2026-04-27)
 
 > Note: With the OM2 metric-name preservation fix in this release, OpenMetrics 2.0 can now be
